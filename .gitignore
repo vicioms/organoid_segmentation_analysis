@@ -1,0 +1,6 @@
+data/
+models/
+archive/
+analysis/
+slurm/
+*__pycache__*
